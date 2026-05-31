@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #0f766e;
+  --brand-dark: #0d9488;
+  --surface: #f0fdfa;
+}
+
+body {
+  background: linear-gradient(160deg, #f0fdfa 0%, #f8fafc 45%, #eef2ff 100%);
+  min-height: 100vh;
+}
+
+input[type="range"] {
+  accent-color: var(--brand);
+}
+
+@layer utilities {
+  .glass {
+    @apply border border-white/60 bg-white/80 shadow-lg backdrop-blur-sm;
+  }
+}
